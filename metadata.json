@@ -1,0 +1,6 @@
+{
+  "name": "Wallettoᵐᵗ — Personal Finance & Cash-Source Suite",
+  "description": "Official product and download website for Wallettoᵐᵗ — private, offline-first personal finance and Cash-Source management natively on Android (.apk) and Windows Desktop (.exe / .msi).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

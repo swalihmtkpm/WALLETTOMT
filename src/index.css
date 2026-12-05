@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --wt-bg: #f1f7f3;
+    --wt-surface: #ffffff;
+    --wt-surface-elevated: #e7f1eb;
+    --wt-border: #cfe1d6;
+    --wt-border-subtle: #ddebe2;
+    --wt-accent: #009c46;
+    --wt-accent-bright: #00b04f;
+    --wt-text: #0a1b12;
+    --wt-text-secondary: #415c4e;
+    --wt-amber: #c78300;
+    --wt-red: #d93b3b;
+    --wt-sky: #0284c7;
+  }
+
+  .dark {
+    --wt-bg: #07100c;
+    --wt-surface: #0e1a14;
+    --wt-surface-elevated: #14261d;
+    --wt-border: #1e372a;
+    --wt-border-subtle: #162920;
+    --wt-accent: #00b04f;
+    --wt-accent-bright: #00e676;
+    --wt-text: #eef6f0;
+    --wt-text-secondary: #8ea89a;
+    --wt-amber: #f5b942;
+    --wt-red: #f26161;
+    --wt-sky: #38bdf8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--wt-bg);
+    color: var(--wt-text);
+    font-family: "DM Sans", "Noto Sans Malayalam", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Plus Jakarta Sans", "Noto Sans Malayalam", "Noto Sans Arabic", system-ui, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle architectural grid background for hero and sync sections */
+.wt-grid-bg {
+  background-image: linear-gradient(to right, rgba(30, 55, 42, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 55, 42, 0.16) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.dark .wt-grid-bg {
+  background-image: linear-gradient(to right, rgba(30, 55, 42, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 55, 42, 0.28) 1px, transparent 1px);
+}
